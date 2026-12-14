@@ -17,7 +17,7 @@ The Midnight Ocean is a cinematic 3D environment created using Blender. It featu
 Add your final rendered images here.
 
 ## Animation
-Watch the complete animation: [YouTube Video](YOUR_VIDEO_LINK)
+Watch the complete animation: [YouTube Video] https://youtu.be/eTvnAicZCnw
 
 ## Project Files
 The Blender `.blend` file and supporting project assets are included in this repository.
